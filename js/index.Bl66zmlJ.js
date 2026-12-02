@@ -1,0 +1,1 @@
+import{d as r}from"./index.D9_YyndK.js";import{aN as o,aO as s}from"./vendor.AxYX5IwA.js";import"./vue.Bo7HkXY2.js";import"./fabric.C79D1MlT.js";const t={class:"box-border p-10px"};const a=r({},[["render",function(r,a){return o(),s("div",t,"私聊定制")}]]);export{a as default};
