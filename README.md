@@ -13,11 +13,11 @@
   <a href="" target="_blank">
     <img src="https://img.shields.io/github/stars/Qiu-Jun/element-fabric-editor?style=flat" alt="stars" />
   </a>
-	
+
   <a href="" target="_blank">
     <img src="https://img.shields.io/github/forks/Qiu-Jun/element-fabric-editor?style=flat" alt="stars" />
   </a>
-	
+
   <a href="https://github.com/Qiu-Jun/element-fabric-editor/graphs/contributors" target="_blank">
     <img src="https://img.shields.io/github/contributors/Qiu-Jun/element-fabric-editor" alt="contributors" />
   </a>
@@ -36,8 +36,7 @@
 
 另外此项目也是[electron-fabric-editor](https://github.com/Qiu-Jun/electron-fabric-editor)的`Render`进程
 
- 
-[动图介绍](https://juejin.cn/post/7222141882515128375) · [介绍视频](https://www.bilibili.com/video/BV1US421A7TU/?spm_id_from=333.999.0.0)  · [预览地址](https://qiu-jun.github.io/element-fabric-editor/#/)
+[动图介绍](https://juejin.cn/post/7222141882515128375) · [介绍视频](https://www.bilibili.com/video/BV1US421A7TU/?spm_id_from=333.999.0.0) · [预览地址](https://qiu-jun.github.io/element-fabric-editor/#/)
 
 #### 使用
 
@@ -80,14 +79,13 @@ pnpm commit # 使用此命令编写commit
 - 国际化
 
 ## 贡献规范
-+ 修改代码
-+ git add .
-+ <span style="color: red">pnpm commit</span>(必须, 不接受非规范的commit)
 
-#### 同步情况
-+ perf: 优化setSize组件和workspace插件宽高默认值问题 89eead9104ae6824d4dfb9754b13a5790ef79a95
+- 修改代码
+- git add .
+- <span style="color: red">pnpm commit</span>(必须, 不接受非规范的commit)
 
-#### undo
+#### Todo
+
 - [x] 首页拆分组件
 - [x] 使用store 替换 home的provide
 - [x] i18n模块化
@@ -119,6 +117,7 @@ pnpm commit # 使用此命令编写commit
 <!-- readme: collaborators -end -->
 
 ## 贡献者
+
 <!-- readme: collaborators,contributors -start -->
 <table>
 <tr>
