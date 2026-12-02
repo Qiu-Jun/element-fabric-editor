@@ -133,6 +133,14 @@ class ServersPlugin {
         textPaths.push({ id: item.id, path: item.path })
         item.path = null
       }
+      // 设置锁定对象
+      if (item.extension?.isLocked) {
+        item.lockMovementX = true
+        item.lockMovementY = true
+        item.lockRotation = true
+        item.lockScalingX = true
+        item.lockScalingY = true
+      }
     })
     // 历史模板里的图片可能没有 crossOrigin，补上避免画布被污染
     this._ensureImageCrossOrigin(temp.objects)
